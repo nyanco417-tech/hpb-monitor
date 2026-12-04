@@ -2,16 +2,16 @@
   "date": "2026-12-04",
   "salons": {
     "fullmoon": {
-      "reviewCount": 323,
+      "reviewCount": 324,
       "rating": 4.9,
       "recentPostDates": [],
-      "blogCount": 524
+      "blogCount": 526
     },
     "flower": {
       "reviewCount": 320,
       "rating": 4.9,
       "recentPostDates": [],
-      "blogCount": 375
+      "blogCount": 376
     },
     "lastella": {
       "reviewCount": 252,
