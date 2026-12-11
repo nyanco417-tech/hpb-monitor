@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-12",
+  "salons": {
+    "fullmoon": {
+      "reviewCount": 326,
+      "rating": 4.91,
+      "recentPostDates": [],
+      "blogCount": 544
+    },
+    "flower": {
+      "reviewCount": 321,
+      "rating": 4.91,
+      "recentPostDates": [],
+      "blogCount": 381
+    },
+    "lastella": {
+      "reviewCount": 256,
+      "rating": 4.95,
+      "recentPostDates": [],
+      "blogCount": 155
+    },
+    "sisu": {
+      "reviewCount": 250,
+      "rating": 4.94,
+      "recentPostDates": [],
+      "blogCount": 606
+    },
+    "cocoparis": {
+      "reviewCount": 101,
+      "rating": 4.91,
+      "recentPostDates": [],
+      "blogCount": 26
+    },
+    "lilou_jingu": {
+      "reviewCount": 45,
+      "rating": 4.93,
+      "recentPostDates": [],
+      "blogCount": 19
+    },
+    "lilou_ikebukuro": {
+      "reviewCount": 97,
+      "rating": 4.67,
+      "recentPostDates": [],
+      "blogCount": 20
+    },
+    "cherie": {
+      "reviewCount": 205,
+      "rating": 4.95,
+      "recentPostDates": [],
+      "blogCount": 9
+    }
+  }
+}
